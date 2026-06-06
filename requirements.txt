@@ -1,0 +1,6 @@
+chainlit
+google-generativeai
+chromadb
+sentence-transformers
+python-dotenv
+requests
